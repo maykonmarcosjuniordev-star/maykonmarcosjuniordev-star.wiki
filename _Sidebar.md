@@ -1,5 +1,13 @@
-# Japanese
-## Kanji
+# [[Japanese]]
+* ## [[Kanji]]
+* ## [[Hiragana]]
+* ## [[Katakana]]
 
-# Science
-## Computation
+
+# [[Ciencia]]
+* ## [[Math]]
+  * #### [[Algebra Linear]]
+  * #### [[Quartenions]]
+* ## [[Physics]]
+* ## [[LLMs]]
+  * #### [[Backpropagation]]
