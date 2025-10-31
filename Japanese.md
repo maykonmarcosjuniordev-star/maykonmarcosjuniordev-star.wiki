@@ -1,4 +1,4 @@
-#  This page refers to my endeavors on Learning Japanese
+This page refers to my endeavors on Learning Japanese
 
 Pages:
 - [Kanji](Kanji)
