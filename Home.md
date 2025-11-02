@@ -4,5 +4,5 @@ I'm creating it to store some configurations I have spread out through google do
 
 ## Pages (Main)
 - [[Japanese]]
-- [[Ciência]]
+- [[Ciencia]]
 - [[TODO]]
